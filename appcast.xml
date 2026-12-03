@@ -7,6 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Mises à jour de Teeckets pour macOS.</description>
         <language>fr</language>
         <item>
+            <title>0.7.3</title>
+            <pubDate>Thu, 03 Dec 2026 13:57:41 +0100</pubDate>
+            <sparkle:version>20261203125054</sparkle:version>
+            <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/meutiti/teeckets-releases/releases/download/v0.7.3/Teeckets-0.7.3-20261203125054-macOS-arm64.zip" length="194885974" type="application/octet-stream" sparkle:edSignature="96/OZ+dS+/85sWk/6Yz6eqXQtACCU1J5rDy/viIT8qQT5K5TM5czlWcMJ6a54HkuvLtSCqG3hpG8UtCcNCOPBQ=="></enclosure>
+        </item>
+        <item>
             <title>0.7.2</title>
             <pubDate>Wed, 02 Dec 2026 22:07:27 +0100</pubDate>
             <sparkle:version>20261202210232</sparkle:version>
@@ -386,6 +395,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eNGsPfXXRBOgaGnxN92jUBvrdVLznYvCrBDhCWWZO50YV7BfmB9FJs78EZXtsKeLjn5BJRiNf+UbSvdQxPIfCw==
-length: 31861
+edSignature: NRPwOZ4KFoFBAn0xn5jfRbt6YeuPKKN1019kWLTxgYYnD1pX66RWlz+FyD4vHkiAge+RWtikUe1JHq9mn00gCQ==
+length: 32602
 -->
